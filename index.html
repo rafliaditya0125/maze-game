@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maze Games</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+    <div class="game-container">
+        <h1 class="text-3xl font-bold mb-4 text-white">Maze Explorer</h1>
+        <div class="game-header">
+            <div id="level-display">Level: 1</div>
+            <div id="lives-display">Lives: 3</div>
+            <div id="timer-display">Time: 0:00</div>
+        </div>
+        <canvas id="mazeCanvas"></canvas>
+        <div id="message-box" class="message-box"></div>
+        <div class="game-controls">
+            <button id="startButton" class="btn">Start Game</button>
+            <button id="resetButton" class="btn" style="display: none;">Reset Game</button>
+        </div>
+    </div>
+</body>
+</html>
