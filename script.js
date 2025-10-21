@@ -24,12 +24,12 @@ let gameStarted = false;
 let gameOver = false;
 // Time limits for each level (in seconds)
 const levelTimeLimits = [
-null, // Level 0 (unused)
-60, // Level 1: 60 seconds
-50, // Level 2: 50 seconds
-40, // Level 3: 40 seconds
-30, // Level 4: 30 seconds
-25 // Level 5: 25 seconds
+    null, // Level 0 (unused)
+    60, // Level 1: 60 seconds
+    50, // Level 2: 50 seconds
+    40, // Level 3: 40 seconds
+    30, // Level 4: 30 seconds
+    30 // Level 5: 25 seconds
 ];
 // Player and wall colors
 const playerColor = '#f6e05e'; // Yellow
@@ -216,8 +216,7 @@ function nextLevel() {
     } else {
         showMessage(`Level ${currentLevel} Unlocked!`, false);
         setTimeout(() => {
-            initGame(true); // Re-initialize game for the next level, keeping
-            lives
+            initGame(true); // Re-initialize game for the next level, keeping lives
         }, 1500); // Short delay to show message
     }
 }
